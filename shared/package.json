@@ -1,0 +1,14 @@
+{
+  "name": "@secureflow/shared",
+  "version": "1.0.0",
+  "description": "Shared constants, validators and types for SecureFlow",
+  "main": "index.js",
+  "exports": {
+    "./constants": "./constants.js",
+    "./validators": "./validators.js",
+    "./types": "./types.js"
+  },
+  "dependencies": {
+    "joi": "^17.11.0"
+  }
+}
